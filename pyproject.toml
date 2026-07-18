@@ -1,0 +1,9 @@
+[project]
+name = "aether-mt5"
+version = "1.1.0"
+description = "Adaptive multi-market MT5 signal and execution research engine"
+requires-python = ">=3.11,<3.14"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
